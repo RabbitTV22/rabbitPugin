@@ -22,7 +22,7 @@ public final class Rabbit extends JavaPlugin implements Listener {
             return;
         }
         getServer().getPluginManager().registerEvents(this, this);
-        getServer().getPluginManager().registerEvents(new EventHandlers(), this);
+        //getServer().getPluginManager().registerEvents(new EventHandlers(), this);
         Commands commandsClass = new Commands();
         String[] commands = {"spawn","website","nv","rabbitreload","map"};
         for (String command : commands) {

@@ -30,6 +30,9 @@ public class Commands implements CommandExecutor {
         } else if (command.getName().equalsIgnoreCase("website")) {
             sender.sendMessage(mm.deserialize(plugin.MessagesConfig.getString("website", "<red><b>Visit the website<br><click:open_url:https://www.rabbit-network.net>www.rabbit-network.net")));
             return true;
+        } else if (command.getName().equalsIgnoreCase("discord") || command.getName().equalsIgnoreCase("disc")) {
+            sender.sendMessage(mm.deserialize(plugin.MessagesConfig.getString("discord", "<gradient:#7915EF:#443CD6><shadow:#482079:1><click:open_url:'https://discord.gg/AGnu449cMf'>Join the Discord! (click me)</click>")));
+            return true;
         } else if (command.getName().equalsIgnoreCase("nv")) {
             if (sender instanceof Player player) {
 
